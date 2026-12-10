@@ -5,7 +5,7 @@
       "type": "multiple_choice",
       "prompt": "Why can't you tell whether a document is accessible just by looking at it?",
       "answerPool": [
-        "Assistive technology relies on how the file is built, not on how it looks",
+        "Assistive technology relies on what each item is (its semantics), not on how it looks",
         "Appearance matters only for printed copies, not for what is read on screen",
         "A document that looks well organized is accessible once it has been spell-checked",
         "Different screens display the same file differently, so appearance can't be compared",
@@ -45,21 +45,21 @@
     {
       "id": "general-q3",
       "type": "multiple_choice",
-      "prompt": "How should you create a bulleted list?",
+      "prompt": "What is the most reliable way to create a bulleted list?",
       "answerPool": [
         "Use the bullet button so the program builds a real list",
-        "Type a dash at the start of each line",
-        "Type an asterisk and a space before each item",
         "Use the Tab key to indent each line",
         "Insert a table with one column",
-        "Type the letter o before each line",
         "Separate each item with a blank line",
-        "Bold the first word of each line",
+        "Put each item on its own line and bold the first word",
+        "Type the letter o before each line",
         "Put each item in its own text box",
         "Use a different font size for each item",
         "Center each line",
         "Add an emoji before each item",
-        "Number the items by hand"
+        "Highlight each item in a different color",
+        "Underline the first word of each line",
+        "Draw a bullet shape in front of each line"
       ],
       "screenId": "real-structure"
     },
