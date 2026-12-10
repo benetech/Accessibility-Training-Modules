@@ -81,7 +81,7 @@
     {
       "id": "general-accessibility",
       "title": "Accessibility Basics for Everyone",
-      "version": "0.1.15",
+      "version": "0.1.16",
       "folder": "modules/general-accessibility",
       "active": false,
       "pinToTop": true,
@@ -166,11 +166,11 @@
     {
       "id": "powerpoint-accessibility-advanced",
       "title": "Making PowerPoint Presentations Accessible - Advanced",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "folder": "modules/powerpoint-accessibility-advanced",
       "active": false,
       "optional": true,
-      "minAppVersion": "0.10.4",
+      "minAppVersion": "0.10.8",
       "resources": [
         {
           "name": "MS PowerPoint Accessibility Checklist",

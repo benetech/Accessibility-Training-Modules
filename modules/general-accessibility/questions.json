@@ -106,48 +106,6 @@
       "screenId": "images"
     },
     {
-      "id": "general-q5",
-      "type": "multiple_choice",
-      "prompt": "A screenshot shows an error message. What should its alt text include?",
-      "answerPool": [
-        "The wording of the error message and any other key text shown",
-        "A general description such as \"a screenshot of a window\"",
-        "The name of the program shown in the screenshot",
-        "A description of the window's layout and colors",
-        "Only the first line of the error message",
-        "Nothing, because screenshots are decorative",
-        "The name of the person who took it",
-        "A link to the software's help page",
-        "The file name of the screenshot",
-        "The size and resolution of the image",
-        "The date and time it was taken",
-        "The folder where it is saved",
-        "A note thanking the reader"
-      ],
-      "screenId": "screenshots-complex"
-    },
-    {
-      "id": "general-q6",
-      "type": "multiple_choice",
-      "prompt": "What is the best way to handle a complex chart?",
-      "answerPool": [
-        "Write a short alt text summary and put the full description or data in nearby text",
-        "Put the whole explanation into the alt text field",
-        "Mark it as decorative since the data is explained elsewhere",
-        "Replace it with a screenshot of the chart",
-        "Describe only the chart's colors",
-        "Make the chart larger",
-        "Add more colors so the data stands out",
-        "Remove the axis labels to reduce clutter",
-        "Save the chart as a separate PDF",
-        "Add a title in a text box over the chart",
-        "Use red and green for the main categories",
-        "Paste the chart in as a picture only",
-        "Use a smaller font on the chart"
-      ],
-      "screenId": "screenshots-complex"
-    },
-    {
       "id": "general-q7",
       "type": "multiple_choice",
       "prompt": "A status column uses red, yellow, and green dots. How do you make it accessible?",
