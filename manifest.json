@@ -2,6 +2,17 @@
   "latestAppVersion": "0.10.4",
   "appChangelog": [
     {
+      "version": "0.10.10",
+      "date": "2026-12-10",
+      "notes": [
+        "Fixed the quiz going blank when you had answered every question, then went back or left and returned to it.",
+        "If a quiz, lesson or results page can't be loaded, you now see a message with Try Again and Back to Dashboard instead of \"Loading...\" staying on screen. A connection that stops responding now times out and retries on its own.",
+        "Back and Next now stay in the same place on every lesson, review and quiz screen: Back on the left, Next on the right.",
+        "Accessibility Basics for Everyone now appears first in the module list and on the Dashboard.",
+        "Tables in lessons now have grid lines and left-aligned text, and web links in lessons open in your default browser."
+      ]
+    },
+    {
       "version": "0.10.5",
       "date": "2026-10-23",
       "notes": [
