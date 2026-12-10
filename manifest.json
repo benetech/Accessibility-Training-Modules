@@ -81,7 +81,7 @@
     {
       "id": "general-accessibility",
       "title": "Accessibility Basics for Everyone",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "folder": "modules/general-accessibility",
       "active": false,
       "pinToTop": true,
