@@ -78,7 +78,7 @@
     {
       "id": "readability",
       "title": "Readability Foundations",
-      "body": "A few document-wide formatting choices affect every single reader, not just screen reader users.\n\n**Do:**\n\n- {{answer:word-q19}}Use a minimum font size of 12pt; 16-18pt is even better for readers with low vision.{{/answer}}\n- Use a simple sans-serif font, such as Arial, Calibri, or Verdana.\n- Set line spacing to 1.5 or higher.\n- Left-align all text.\n\n**Don't:** {{answer:word-q14}}Justify text{{/answer}} - the uneven word spacing it creates makes lines harder to track, especially for readers with dyslexia or low vision."
+      "body": "A few document-wide formatting choices affect every single reader, not just screen reader users.\n\n**Do:**\n\n- {{answer:word-q19}}Use a minimum font size of 14pt; 16-18pt is even better for readers with low vision.{{/answer}} (Note: 12pt may be used in very large documents, such as a legal document, but many readers with low vision still have to enlarge text at 12pt.)\n- Use a simple sans-serif font, such as Arial, Calibri, or Verdana.\n- Set line spacing to 1.5 or higher.\n- Left-align all text.\n\n**Don't:** {{answer:word-q14}}Justify text{{/answer}} - the uneven word spacing it creates makes lines harder to track, especially for readers with dyslexia or low vision."
     },
     {
       "id": "accessibility-checker",

@@ -81,7 +81,7 @@
     {
       "id": "general-accessibility",
       "title": "Accessibility Basics for Everyone",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "folder": "modules/general-accessibility",
       "active": false,
       "pinToTop": true,
@@ -98,7 +98,7 @@
     {
       "id": "word-accessibility",
       "title": "Making Microsoft Word Documents Accessible",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "folder": "modules/word-accessibility",
       "active": true,
       "recertDays": 365,
@@ -122,7 +122,7 @@
     {
       "id": "word-accessibility-advanced",
       "title": "Making Microsoft Word Documents Accessible - Advanced",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "folder": "modules/word-accessibility-advanced",
       "active": true,
       "optional": true,

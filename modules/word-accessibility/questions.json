@@ -236,7 +236,7 @@
       "type": "multiple_choice",
       "prompt": "What's the minimum font size you should use for body text?",
       "answerPool": [
-        "12pt (16-18pt is even better for low vision)",
+        "14pt (16-18pt is even better for low vision)",
         "11pt, since that's Word's own default font size",
         "10.5pt, since that's standard for legal documents",
         "10pt",
