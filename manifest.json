@@ -2,6 +2,13 @@
   "latestAppVersion": "0.10.11",
   "appChangelog": [
     {
+      "version": "0.10.12",
+      "date": "2026-12-10",
+      "notes": [
+        "The results page now opens your score with an encouraging phrase when you pass: \"Congratulations, a perfect score!\" for 100%, \"Excellent!\" for 90% and up, and \"Well done!\" for any other pass."
+      ]
+    },
+    {
       "version": "0.10.11",
       "date": "2026-12-10",
       "notes": [
