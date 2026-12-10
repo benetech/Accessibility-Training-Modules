@@ -85,6 +85,27 @@
       "screenId": "images"
     },
     {
+      "id": "general-q18",
+      "type": "multiple_choice",
+      "prompt": "Which is the best alt text for a photo of a student using a phone on a campus bench?",
+      "answerPool": [
+        "A student sits on a campus bench, using a phone",
+        "Image of a student on a bench with a phone",
+        "Student",
+        "IMG_2041.jpg",
+        "A photo",
+        "Campus bench",
+        "Picture of student",
+        "Stock photo",
+        "Click to enlarge",
+        "Photo credit: Benetech",
+        "Phone",
+        "Bench",
+        "Decorative"
+      ],
+      "screenId": "images"
+    },
+    {
       "id": "general-q5",
       "type": "multiple_choice",
       "prompt": "A screenshot shows an error message. What should its alt text include?",
@@ -103,7 +124,7 @@
         "The folder where it is saved",
         "A note thanking the reader"
       ],
-      "screenId": "images"
+      "screenId": "screenshots-complex"
     },
     {
       "id": "general-q6",
@@ -124,7 +145,7 @@
         "Paste the chart in as a picture only",
         "Use a smaller font on the chart"
       ],
-      "screenId": "images"
+      "screenId": "screenshots-complex"
     },
     {
       "id": "general-q7",
