@@ -1,5 +1,5 @@
 {
-  "latestAppVersion": "0.10.10",
+  "latestAppVersion": "0.10.11",
   "appChangelog": [
     {
       "version": "0.10.11",
@@ -105,12 +105,12 @@
     {
       "id": "word-accessibility",
       "title": "Making Microsoft Word Documents Accessible",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "folder": "modules/word-accessibility",
       "active": true,
       "recertDays": 365,
       "passingScore": 80,
-      "minAppVersion": "0.10.4",
+      "minAppVersion": "0.10.11",
       "resources": [
         {
           "name": "MS Word Accessibility Checklist",
@@ -129,12 +129,12 @@
     {
       "id": "word-accessibility-advanced",
       "title": "Making Microsoft Word Documents Accessible - Advanced",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "folder": "modules/word-accessibility-advanced",
       "active": true,
       "optional": true,
       "passingScore": 80,
-      "minAppVersion": "0.10.4",
+      "minAppVersion": "0.10.11",
       "resources": [
         {
           "name": "MS Word Accessibility Checklist",
@@ -153,12 +153,12 @@
     {
       "id": "powerpoint-accessibility",
       "title": "Making PowerPoint Presentations Accessible",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "folder": "modules/powerpoint-accessibility",
       "active": false,
       "recertDays": 365,
       "passingScore": 80,
-      "minAppVersion": "0.10.4",
+      "minAppVersion": "0.10.11",
       "resources": [
         {
           "name": "MS PowerPoint Accessibility Checklist",
@@ -173,11 +173,11 @@
     {
       "id": "powerpoint-accessibility-advanced",
       "title": "Making PowerPoint Presentations Accessible - Advanced",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "folder": "modules/powerpoint-accessibility-advanced",
       "active": false,
       "optional": true,
-      "minAppVersion": "0.10.8",
+      "minAppVersion": "0.10.11",
       "resources": [
         {
           "name": "MS PowerPoint Accessibility Checklist",
