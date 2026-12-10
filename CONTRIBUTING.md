@@ -8,7 +8,7 @@ PRs identified as bot/AI-submitted without a human author taking ownership will 
 
 ## Content structure
 
-Every module opens with an **Overview** screen (`"id": "overview"`): a **Topics covered** list of the module's own screen titles first, then **Why this matters**. It has no video and no quiz question. Keep the topics list in sync whenever a screen is added, renamed, or removed.
+Every module opens with an **Overview** screen (`"id": "overview"`): a **Topics covered** list of the module's own screen titles first, then **Why this matters**. It has no video and no quiz question. Keep the topics list in sync whenever a screen is added, renamed, or removed. Each topic can link straight to its screen with `[Screen Title](#screen:screen-id)` (the `id` from `content.json`); a link to an id that does not exist does nothing. This needs Accessibility Training Tool 0.10.11 or newer, so set the module's `minAppVersion` to at least that.
 
 Each screen in a module's `content.json` may have at most one `video`. If a screen's material would need two videos to cover, split it into two screens instead - one topic, one matching video, per screen. This keeps each screen's video directly tied to the content it's on, rather than a screen covering more ground than its single video does.
 
