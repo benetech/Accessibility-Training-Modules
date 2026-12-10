@@ -2,6 +2,13 @@
   "latestAppVersion": "0.10.10",
   "appChangelog": [
     {
+      "version": "0.10.11",
+      "date": "2026-12-10",
+      "notes": [
+        "The topics listed on a module's Overview now link straight to their lessons."
+      ]
+    },
+    {
       "version": "0.10.10",
       "date": "2026-12-10",
       "notes": [
@@ -81,13 +88,13 @@
     {
       "id": "general-accessibility",
       "title": "Accessibility Basics for Everyone",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "folder": "modules/general-accessibility",
       "active": false,
       "pinToTop": true,
       "recertDays": 730,
       "passingScore": 80,
-      "minAppVersion": "0.10.9",
+      "minAppVersion": "0.10.11",
       "resources": [
         {
           "name": "Accessibility Basics Quick Reference",
