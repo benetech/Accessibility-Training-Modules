@@ -27,18 +27,18 @@
       "prompt": "How do you tell a screen reader which row or column in a table contains headers?",
       "answerPool": [
         "Check Header Row and/or First Column in Table Design",
-        "Turn on Repeat Header Rows in the Layout tab",
         "Bold the header text",
+        "Bold the header text",
+        "Bold the header text",
+        "Bold the header text",
+        "Turn on Repeat Header Rows in the Layout tab",
         "It's automatic - no action needed",
         "Add the header text to the table's alt text instead of the cells",
         "Merge the header cells together",
         "Color the header row a different shade",
         "Add the word \"Header\" inside each header cell",
         "Use a larger font size for the header row",
-        "Add a border around the header row",
-        "Center-align the text in the header row",
-        "Insert a caption above the table describing which row is the header",
-        "Sort the table so the header row is always on top"
+        "Add a border around the header row"
       ],
       "screenId": "accessible-tables"
     },
@@ -112,6 +112,9 @@
       "answerPool": [
         "Modify the Heading 2 style so all of your Heading 2s update at once",
         "Select each heading and change its font and size by hand",
+        "Select each heading and change its font and size by hand",
+        "Select each heading and change its font and size by hand",
+        "Select each heading and change its font and size by hand",
         "Use Find and Replace to change the font on the heading text",
         "Select all text and apply the new font to the whole document",
         "Format one heading, then copy that look onto the rest with Format Painter",
@@ -119,10 +122,7 @@
         "Bold each heading",
         "Insert a text box containing each heading",
         "Convert the headings to a table",
-        "Press Enter before each heading to space them out",
-        "Change the document's proofing language",
-        "Turn on the Navigation Pane",
-        "Apply the Title style to every heading"
+        "Press Enter before each heading to space them out"
       ],
       "screenId": "language-and-styles"
     },
@@ -238,6 +238,9 @@
       "answerPool": [
         "Use Save As/Export with the accessibility tagging options enabled",
         "Print to PDF",
+        "Print to PDF",
+        "Print to PDF",
+        "Print to PDF",
         "Save As PDF, but skip the Options dialog entirely",
         "Save As PDF/A without checking the tagging option",
         "Use Save As, but choose the smallest file size PDF option",
@@ -245,10 +248,7 @@
         "Copy and paste the text into a PDF editor",
         "Use a third-party PDF converter website",
         "Save the document as an .rtf file first, then convert that to PDF",
-        "Print the document, then scan the pages into a PDF",
-        "Export to PDF, then manually select the \"Best for printing\" option",
-        "Use File > Share > Email as PDF Attachment",
-        "Convert to PDF using the Accessibility Checker itself"
+        "Print the document, then scan the pages into a PDF"
       ],
       "screenId": "export-to-pdf"
     }

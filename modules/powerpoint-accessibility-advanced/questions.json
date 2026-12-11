@@ -7,6 +7,9 @@
       "answerPool": [
         "Nearby text on the slide, the slide's Notes, or an appendix slide",
         "Nowhere else - the alt text field itself should contain the entire explanation",
+        "Nowhere else - the alt text field itself should contain the entire explanation",
+        "Nowhere else - the alt text field itself should contain the entire explanation",
+        "Nowhere else - the alt text field itself should contain the entire explanation",
         "Only in a separate document that isn't part of the presentation",
         "Only in the file name of the chart image",
         "Only in the chart's title bar",
@@ -14,10 +17,7 @@
         "Only in a footnote on the very last slide",
         "Only in the PowerPoint file's document properties",
         "Only in a comment attached to the slide",
-        "Only in the chart's legend",
-        "Only in the alt text of an unrelated image",
-        "Only spoken aloud, never written down",
-        "Only in the Slide Master"
+        "Only in the chart's legend"
       ],
       "screenId": "complex-images"
     },
@@ -70,6 +70,9 @@
       "answerPool": [
         "The shapes need to be grouped into a single object, with alt text added to that group",
         "Alt text needs to be added to each individual shape separately",
+        "Alt text needs to be added to each individual shape separately",
+        "Alt text needs to be added to each individual shape separately",
+        "Alt text needs to be added to each individual shape separately",
         "The shapes need to be converted to a single picture, then given alt text",
         "Only the topmost shape in the stack needs alt text",
         "The shapes need to be ungrouped so each one can be read independently",
@@ -77,10 +80,7 @@
         "The shapes need to be resized to the same dimensions",
         "The shapes need a hyperlink attached",
         "The shapes need to be recolored to match the theme",
-        "The shapes need to be converted to SmartArt",
-        "The shapes need to be locked in place",
-        "The shapes need to be given sequential animation",
-        "The shapes need to be duplicated onto every slide"
+        "The shapes need to be converted to SmartArt"
       ],
       "screenId": "grouped-objects"
     },
@@ -175,6 +175,9 @@
       "answerPool": [
         "A second, non-color indicator - a text label, symbol, or pattern - alongside each color",
         "A legend explaining what each color means, placed on a separate slide",
+        "A legend explaining what each color means, placed on a separate slide",
+        "A legend explaining what each color means, placed on a separate slide",
+        "A legend explaining what each color means, placed on a separate slide",
         "A slightly larger dot for the most important status",
         "A brighter shade of each color to improve contrast",
         "An animation drawing attention to each dot",
@@ -182,10 +185,7 @@
         "A louder transition sound",
         "A larger font size for the surrounding text",
         "A border around each dot",
-        "A hyperlink on each dot linking to more detail",
-        "A different font for each status",
-        "A caption naming the color scheme's designer",
-        "A table of contents entry for each status"
+        "A hyperlink on each dot linking to more detail"
       ],
       "screenId": "color-alone"
     },
@@ -343,6 +343,9 @@
       "answerPool": [
         "Check the deck by hand for what is still missing, such as titles, alt text, and reading order",
         "Nothing more - applying the template fixes the deck's accessibility issues",
+        "Nothing more - applying the template fixes the deck's accessibility issues",
+        "Nothing more - applying the template fixes the deck's accessibility issues",
+        "Nothing more - applying the template fixes the deck's accessibility issues",
         "Run the Accessibility Checker and fix only what it flags, with no manual review",
         "Check only the fonts and colors, since the template handles everything else",
         "Export the deck to PDF, which fixes any remaining problems",
@@ -350,10 +353,7 @@
         "Convert every slide to a picture so the layout can't shift",
         "Delete the slide master so old formatting can't conflict",
         "Group all the objects on each slide into one shape",
-        "Turn on automatic alt text for every picture and trust it",
-        "Add a transition to each slide so the changes are easy to see",
-        "Compress every picture to reduce the file size",
-        "Rename the file so it includes the word Benetech"
+        "Turn on automatic alt text for every picture and trust it"
       ],
       "screenId": "existing-deck-template"
     },
