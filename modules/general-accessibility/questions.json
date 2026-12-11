@@ -28,6 +28,9 @@
       "answerPool": [
         "Apply the built-in Heading style, such as Heading 2",
         "Make it bold and increase the font size",
+        "Make it bold and increase the font size",
+        "Make it bold and increase the font size",
+        "Make it bold and increase the font size",
         "Type it in all capital letters",
         "Put it in a text box with a border",
         "Underline it and center it",
@@ -35,10 +38,7 @@
         "Change its font color to blue",
         "Add a bullet in front of it",
         "Place it in a table cell",
-        "Highlight it in yellow",
-        "Put it in the header of the page",
-        "Number it by hand",
-        "Italicize it"
+        "Highlight it in yellow"
       ],
       "screenId": "real-structure"
     },
@@ -69,18 +69,18 @@
       "prompt": "What should you do with a purely decorative image, such as a divider line?",
       "answerPool": [
         "Mark it as decorative so screen readers skip it",
-        "Write a short description of how it looks",
         "Leave its alt text blank without marking it",
+        "Leave its alt text blank without marking it",
+        "Leave its alt text blank without marking it",
+        "Leave its alt text blank without marking it",
+        "Write a short description of how it looks",
         "Describe it as \"decorative divider\" in the alt text",
         "Delete it, since a decorative image can't be accessible",
         "Group it with the nearest paragraph",
         "Convert it to a PDF",
         "Add the word \"image\" to the file name",
         "Replace it with a larger image",
-        "Add a caption under it",
-        "Change its color to gray",
-        "Use the company name as its alt text",
-        "Turn it into a hyperlink"
+        "Add a caption under it"
       ],
       "screenId": "images"
     },
@@ -111,18 +111,18 @@
       "prompt": "A status column uses red, yellow, and green dots. How do you make it accessible?",
       "answerPool": [
         "Add a text label such as Done, In progress, or Not started next to each dot",
-        "Make the colors brighter",
         "Add a legend explaining what each color means",
+        "Add a legend explaining what each color means",
+        "Add a legend explaining what each color means",
+        "Add a legend explaining what each color means",
+        "Make the colors brighter",
         "Use darker shades of the same colors",
         "Switch to blue, orange, and purple dots",
         "Make the dots larger",
         "Remove the column",
         "Add a border around the column",
         "Move the column to the last page",
-        "Use only red and green",
-        "Add alt text to the whole table",
-        "Bold the whole column",
-        "Underline the dots"
+        "Use only red and green"
       ],
       "screenId": "color"
     },
@@ -175,6 +175,9 @@
       "answerPool": [
         "Set Spacing Before or After in the paragraph settings",
         "Press Enter two or three times between paragraphs",
+        "Press Enter two or three times between paragraphs",
+        "Press Enter two or three times between paragraphs",
+        "Press Enter two or three times between paragraphs",
         "Insert several empty lines before each heading",
         "Add extra spaces at the end of each paragraph",
         "Press Enter twice after every sentence",
@@ -182,10 +185,7 @@
         "Add a text box that contains space",
         "Add a table with empty rows",
         "Use the Tab key repeatedly",
-        "Change the font size of the empty lines",
-        "Insert a horizontal line",
-        "Use justified text",
-        "Reduce the page margins"
+        "Change the font size of the empty lines"
       ],
       "screenId": "readable"
     },
@@ -259,6 +259,9 @@
       "answerPool": [
         "Use Save As or Export with the option that keeps accessibility tags",
         "Use Print and choose Microsoft Print to PDF",
+        "Use Print and choose Microsoft Print to PDF",
+        "Use Print and choose Microsoft Print to PDF",
+        "Use Print and choose Microsoft Print to PDF",
         "Take a screenshot of each page",
         "Email the file to yourself and convert it online",
         "Print it and scan the pages",
@@ -266,10 +269,7 @@
         "Rename the file so it ends in .pdf",
         "Print to PDF twice",
         "Compress the Word file first",
-        "Convert it to an image, then to a PDF",
-        "Add a password before exporting",
-        "Export from Print Preview",
-        "Save it as a webpage first"
+        "Convert it to an image, then to a PDF"
       ],
       "screenId": "pdfs"
     },
@@ -280,6 +280,9 @@
       "answerPool": [
         "Send the PDF together with the original Word or PowerPoint file",
         "Send only the PDF, since it is the final version",
+        "Send only the PDF, since it is the final version",
+        "Send only the PDF, since it is the final version",
+        "Send only the PDF, since it is the final version",
         "Send only the PDF and ask readers to tell you about problems",
         "Send only a scanned copy of the PDF",
         "Say in the email that the PDF might not be accessible, and send nothing else",
@@ -287,10 +290,7 @@
         "Convert the PDF to an image",
         "Send the PDF twice",
         "Print it and mail it",
-        "Shrink the PDF to reduce its size",
-        "Write the content in the email and leave out the attachment",
-        "Rename the file to include \"final\"",
-        "Put the PDF in a zip file"
+        "Shrink the PDF to reduce its size"
       ],
       "screenId": "pdfs"
     },
@@ -322,6 +322,9 @@
       "answerPool": [
         "Read through the file yourself, since the Checker can't judge whether alt text is meaningful",
         "Nothing - a clean check means it is fully accessible",
+        "Nothing - a clean check means it is fully accessible",
+        "Nothing - a clean check means it is fully accessible",
+        "Nothing - a clean check means it is fully accessible",
         "Send it right away, then fix anything readers report",
         "Run the Checker a second time to confirm",
         "Convert it to a PDF, which checks it again",
@@ -329,10 +332,7 @@
         "Change the font",
         "Add color to the headings",
         "Email it to yourself",
-        "Add a table of contents",
-        "Save a second copy",
-        "Lock the document",
-        "Check it only on a phone"
+        "Add a table of contents"
       ],
       "screenId": "checking"
     }

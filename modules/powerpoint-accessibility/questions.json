@@ -28,6 +28,9 @@
       "answerPool": [
         "Keep the shared title text but add a distinguishing suffix like \"(1 of 3)\" to each slide",
         "Repeat the exact same title on every slide in the series, since it's the same topic",
+        "Repeat the exact same title on every slide in the series, since it's the same topic",
+        "Repeat the exact same title on every slide in the series, since it's the same topic",
+        "Repeat the exact same title on every slide in the series, since it's the same topic",
         "Leave every slide after the first one in the series untitled",
         "Give only the first slide a title and leave the rest blank",
         "Rely on the slide number to distinguish them instead of the title text",
@@ -35,10 +38,7 @@
         "Put a count like \"2 of 3\" in the Notes pane instead of the title",
         "Change the title's font color on each slide instead of its text",
         "Merge all the related content onto a single, longer slide instead",
-        "Add today's date to the title instead of a count",
-        "Add ellipses (\"...\") after the title on the later slides",
-        "Add a footnote explaining that the slides are related",
-        "Duplicate the title, then mark the duplicate slides as decorative"
+        "Add today's date to the title instead of a count"
       ],
       "screenId": "slide-titles"
     },
@@ -70,6 +70,9 @@
       "answerPool": [
         "It reads them in the reverse of the order they're listed in the Selection Pane",
         "It reads them in the same top-to-bottom order they're listed in the Selection Pane",
+        "It reads them in the same top-to-bottom order they're listed in the Selection Pane",
+        "It reads them in the same top-to-bottom order they're listed in the Selection Pane",
+        "It reads them in the same top-to-bottom order they're listed in the Selection Pane",
         "It reads them based on their visual left-to-right position on the slide",
         "It reads them in the order they were originally inserted onto the slide",
         "It uses the Reading Order pane instead, exactly like Windows does",
@@ -77,10 +80,7 @@
         "It alphabetizes objects by their assigned name",
         "It reads whichever object is currently selected first",
         "It follows the Z-order shown in the Format menu",
-        "It reads title placeholders last, regardless of position",
-        "It reads objects in a random order each time the slide loads",
-        "It groups all text boxes together before reading any images",
-        "It reads based on each object's file size"
+        "It reads title placeholders last, regardless of position"
       ],
       "screenId": "reading-order"
     },
@@ -133,6 +133,9 @@
       "answerPool": [
         "Mark it as decorative in the Alt Text pane",
         "Leave its alt text field completely blank",
+        "Leave its alt text field completely blank",
+        "Leave its alt text field completely blank",
+        "Leave its alt text field completely blank",
         "Give it a short description anyway, just in case",
         "Delete the alt text field entirely from that object",
         "Type a single space into the description field",
@@ -140,10 +143,7 @@
         "Reduce its size so it's less noticeable",
         "Group it with the nearest text box",
         "Set its transparency to zero",
-        "Add a caption underneath describing it as decorative",
-        "Convert it to a SmartArt graphic",
-        "Apply a border so it's visually distinct",
-        "Add it to the Notes pane instead of the slide"
+        "Add a caption underneath describing it as decorative"
       ],
       "screenId": "decorative-images"
     },
@@ -216,18 +216,18 @@
       "prompt": "What's the recommended minimum font size for body text on a slide?",
       "answerPool": [
         "20pt",
+        "18pt, Microsoft's own built-in minimum",
+        "18pt, Microsoft's own built-in minimum",
+        "18pt, Microsoft's own built-in minimum",
+        "18pt, Microsoft's own built-in minimum",
         "10pt",
         "12pt, matching the standard for a printed document",
         "14pt, since that's the default body text size",
-        "18pt, Microsoft's own built-in minimum",
         "8pt",
         "16pt, matching Word's own minimum recommendation",
         "60pt for every line of text",
         "There's no minimum; readability depends only on contrast",
-        "40pt, but only for the title placeholder",
-        "36pt, but only for bullet points",
-        "9pt for footnotes and citations",
-        "48pt for body text specifically"
+        "40pt, but only for the title placeholder"
       ],
       "screenId": "fonts-and-layout"
     },
@@ -238,6 +238,9 @@
       "answerPool": [
         "40pt",
         "20pt, the same as body text",
+        "20pt, the same as body text",
+        "20pt, the same as body text",
+        "20pt, the same as body text",
         "18pt",
         "24pt",
         "28pt, matching the largest recommended body text size",
@@ -245,10 +248,7 @@
         "60pt for every title",
         "There's no separate minimum for titles specifically",
         "10pt",
-        "44pt exactly, no larger or smaller",
-        "16pt",
-        "8pt",
-        "32pt, matching a live presentation's body text range"
+        "44pt exactly, no larger or smaller"
       ],
       "screenId": "fonts-and-layout"
     },
@@ -280,6 +280,9 @@
       "answerPool": [
         "A rough shape to aim for - what matters is the total amount of text and reading time, not hitting those exact numbers",
         "A strict formula: exactly 6 bullets, no more and no fewer",
+        "A strict formula: exactly 6 bullets, no more and no fewer",
+        "A strict formula: exactly 6 bullets, no more and no fewer",
+        "A strict formula: exactly 6 bullets, no more and no fewer",
         "A hard limit - any slide over 6 bullets automatically fails an accessibility check",
         "A minimum, not a maximum - every slide needs at least 6 bullets",
         "A rule that only applies to body text, never bullet points",
@@ -287,10 +290,7 @@
         "The \"5x5 rule\": exactly 5 bullets of 5 words each",
         "A rule that only matters for printed handouts, not the on-screen slide",
         "A recommendation that applies only to title slides",
-        "A word-count rule with no limit on the number of bullets",
-        "A guideline that's replaced entirely by the font-size minimums",
-        "Up to 6 bullets with up to 6 words each, and never more",
-        "A suggestion that only matters for a printed leave-behind, not a live presentation"
+        "A word-count rule with no limit on the number of bullets"
       ],
       "screenId": "dense-slides"
     },

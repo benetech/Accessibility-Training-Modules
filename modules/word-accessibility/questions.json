@@ -49,6 +49,9 @@
       "answerPool": [
         "Check \"Mark as decorative\" in the alt text panel",
         "Leave its alt text blank",
+        "Leave its alt text blank",
+        "Leave its alt text blank",
+        "Leave its alt text blank",
         "Type \"decorative image\" as the alt text",
         "Set the image's alt text to a single space character",
         "Mention the word \"decorative\" in a caption below the image",
@@ -56,10 +59,7 @@
         "Move the image behind the text using Wrap Text options",
         "Right-click and select \"Send to Back\"",
         "Reduce the image's opacity so it's less noticeable",
-        "Resize the image to be very small",
-        "Group it with a nearby text box",
-        "Set its alt text to match the image's file name",
-        "Convert the image to a watermark"
+        "Resize the image to be very small"
       ],
       "screenId": "decorative-images"
     },
@@ -70,6 +70,9 @@
       "answerPool": [
         "Built-in Heading styles (Heading 1, Heading 2, etc.)",
         "Bold and larger font size",
+        "Bold and larger font size",
+        "Bold and larger font size",
+        "Bold and larger font size",
         "Centered text with a larger font size",
         "A higher outline level set in Format > Paragraph, without changing the style",
         "The Title style applied to every section heading",
@@ -77,10 +80,7 @@
         "Extra blank lines between sections",
         "Underlined section titles",
         "A different font for each section title",
-        "Numbered section titles typed manually (e.g. \"1. Introduction\")",
-        "A text box placed above each section",
-        "A colored highlight behind each section title",
-        "Italicized section titles"
+        "Numbered section titles typed manually (e.g. \"1. Introduction\")"
       ],
       "screenId": "real-headings"
     },
@@ -90,18 +90,18 @@
       "prompt": "What's the correct way to order heading levels in a document?",
       "answerPool": [
         "Start with Heading 1 for the title, then Heading 2, then Heading 3, in sequential order",
-        "Order doesn't matter, as long as every heading uses a Heading style",
         "Skip levels for a cleaner look, e.g. Heading 1 straight to Heading 3",
+        "Skip levels for a cleaner look, e.g. Heading 1 straight to Heading 3",
+        "Skip levels for a cleaner look, e.g. Heading 1 straight to Heading 3",
+        "Skip levels for a cleaner look, e.g. Heading 1 straight to Heading 3",
+        "Order doesn't matter, as long as every heading uses a Heading style",
         "Use the Title style for the main heading",
         "Use Heading 1 for the title and Heading 2 for everything else, regardless of depth",
         "Use Heading 1 for every section, and rely on font size to show which is more important",
         "Start with Heading 2, since Heading 1 is reserved for the document's file name",
         "Use whichever heading level looks best visually on the page",
         "Number the headings manually (1, 1.1, 1.2) instead of relying on heading levels",
-        "Alternate between Heading 1 and Heading 2 for visual variety",
-        "Match the heading level to the font size you want, not the section's place in the outline",
-        "Use the highest heading level only for the very last section, as a summary",
-        "Apply Heading 3 first, then work backward to Heading 1 for higher-level points"
+        "Alternate between Heading 1 and Heading 2 for visual variety"
       ],
       "screenId": "heading-hierarchy"
     },
@@ -132,18 +132,18 @@
       "prompt": "What's the problem with pressing Enter multiple times to add space between paragraphs?",
       "answerPool": [
         "A screen reader announces each empty line as \"blank\"",
+        "It's fine as long as there are no more than two blank lines in a row",
+        "It's fine as long as there are no more than two blank lines in a row",
+        "It's fine as long as there are no more than two blank lines in a row",
+        "It's fine as long as there are no more than two blank lines in a row",
         "It's a problem for accessibility checkers, but not for real screen reader users",
         "It causes inconsistent spacing when the document is viewed on different screen sizes",
-        "It's fine as long as there are no more than two blank lines in a row",
         "There's no real problem with this approach",
         "It makes the document print incorrectly",
         "It uses more storage space in the file",
         "It can accidentally get deleted when someone else edits the document",
         "It only matters if you're using a screen reader on a phone, not a computer",
-        "It makes AutoCorrect stop working for the rest of the document",
-        "It makes the document's word count inaccurate",
-        "It only matters in older versions of Word",
-        "It causes the Table of Contents to skip that section"
+        "It makes AutoCorrect stop working for the rest of the document"
       ],
       "screenId": "blank-lines"
     },
@@ -175,6 +175,9 @@
       "answerPool": [
         "Blue text, underlined",
         "Blue text, not underlined",
+        "Blue text, not underlined",
+        "Blue text, not underlined",
+        "Blue text, not underlined",
         "Underlined only, in the same color as the surrounding text",
         "Green text, underlined",
         "Purple text, underlined",
@@ -182,10 +185,7 @@
         "Bold, but the same color as the surrounding text",
         "Italicized",
         "Blue text, with a box drawn around it",
-        "Gray text, italicized",
-        "Same color as the rest of the text, but larger",
-        "Underlined, in a different font",
-        "Highlighted in yellow, with no color or underline change"
+        "Gray text, italicized"
       ],
       "screenId": "links"
     },
@@ -280,6 +280,9 @@
       "answerPool": [
         "Run it and resolve the errors and warnings it reports",
         "Run it, but only act on the errors, not the warnings",
+        "Run it, but only act on the errors, not the warnings",
+        "Run it, but only act on the errors, not the warnings",
+        "Run it, but only act on the errors, not the warnings",
         "Run it, but only fix issues marked as \"Error\", ignore \"Tips\"",
         "Run it once at the very start, before making any edits",
         "Run it after converting to PDF, not before",
@@ -287,10 +290,7 @@
         "Run it, but only if the document contains images",
         "Run it, and forward the results to someone else without reviewing them yourself",
         "Run it once a year as part of a general document audit",
-        "Run it only if someone specifically asks for an accessible document",
-        "Delegate running it to whoever proofreads the document",
-        "Run it, and only worry about it if it reports more than five issues",
-        "Run it, but don't review what it actually found"
+        "Run it only if someone specifically asks for an accessible document"
       ],
       "screenId": "accessibility-checker"
     }

@@ -95,7 +95,7 @@
     {
       "id": "general-accessibility",
       "title": "Accessibility Basics for Everyone",
-      "version": "0.1.19",
+      "version": "0.1.20",
       "folder": "modules/general-accessibility",
       "active": false,
       "pinToTop": true,
@@ -112,7 +112,7 @@
     {
       "id": "word-accessibility",
       "title": "Making Microsoft Word Documents Accessible",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "folder": "modules/word-accessibility",
       "active": true,
       "recertDays": 365,
@@ -136,7 +136,7 @@
     {
       "id": "word-accessibility-advanced",
       "title": "Making Microsoft Word Documents Accessible - Advanced",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "folder": "modules/word-accessibility-advanced",
       "active": true,
       "optional": true,
@@ -160,7 +160,7 @@
     {
       "id": "powerpoint-accessibility",
       "title": "Making PowerPoint Presentations Accessible",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "folder": "modules/powerpoint-accessibility",
       "active": false,
       "recertDays": 365,
@@ -180,7 +180,7 @@
     {
       "id": "powerpoint-accessibility-advanced",
       "title": "Making PowerPoint Presentations Accessible - Advanced",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "folder": "modules/powerpoint-accessibility-advanced",
       "active": false,
       "optional": true,
