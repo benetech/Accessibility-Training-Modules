@@ -33,6 +33,11 @@ the material.
     isn't the actual reason. The app always draws exactly **one** of
     these four, so a real near-miss is guaranteed on every attempt (which
     one varies, so it's not memorizable either).
+    To make one specific near-miss show up on **every** attempt (the way
+    "3 to 1" always sits beside "4.5 to 1" in the contrast-ratio
+    question), repeat that same answer in all four close slots - the app
+    then draws it every time, exactly once. This is the one place a
+    repeated pool item is intended; never repeat an answer anywhere else.
   - **Items 5-12: the rest.** Still real distractors (never something
     eliminable on sight), just not held to the same "could easily be
     mistaken for correct" bar as the close group. The app draws **two**
