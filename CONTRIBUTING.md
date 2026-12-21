@@ -64,7 +64,7 @@ as a `resources` array:
 
 ```json
 "resources": [
-  { "name": "MS Word Accessibility Checklist", "file": "resources/ms-word-accessibility-checklist.docx" }
+  { "name": "MS Word Accessibility Checklist", "file": "resources/MS-Word Accessibility Checklist.docx" }
 ]
 ```
 
